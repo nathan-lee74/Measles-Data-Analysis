@@ -1,0 +1,34 @@
+---
+title: "Measle Context"
+author: "Nathan Lee"
+format: html
+editor: visual
+---
+
+## Context
+
+The data is on measles and rubella cases around the world from the World Health Organization. The measles outbreak was all over the media around June of 2025, and they continued to be a threat across the globe. They suggest not concluding any causation from this data because there are many confounding variables that were not taken into account of when creating this data set.
+
+## Cleaning
+
+The data, cases_month, is read from sheet 2 where each column is standardized into all lower cases and underscores in replacement of spaces and special characters. Then each column from year to discarded are changed to numeric.
+
+The next data, cases_year, initially makes the first row into column headers, where then each column is standardized just like before. The merged columns in the excel file has to be dealt with as well, and the rename function does that here. It is safe to assume the first row is redundant since it is likely to be a sub-header row, so the slice function drops it.
+
+## Research Questions
+
+Using just the data:
+
+1.  How have monthly measles and rubella cases count changed over time, specifically, are there any seasonal patterns?
+
+    ![](images/clipboard-3068783209.png)![](images/clipboard-3073340126.png)
+
+2.  How do the number of measles and rubella cases that are lab-confirmed, epi-linked, and clinical-only differ across countries
+
+Using supplemental data:
+
+1.  Is measles and rubella vaccination associated with lower case counts across countries?
+
+2.  Do countries with less resources and lower healthcare system capacities detect and report measles and rubella outbreaks slower?
+
+    ![](images/clipboard-2589735598.png)
